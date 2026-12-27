@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Calm mode",
+  "version": "1.0.0",
+  "description": "Hide marketing pop-ups and hurry-up messages, and stop videos that start by themselves, on sites you choose.",
+  "minimum_chrome_version": "110",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Calm mode", "default_popup": "popup.html" }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "calm-mode-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension: hide marketing pop-ups and hurry-up messages, stop autoplay, on sites you choose",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:e2e": "playwright test --trace off",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}

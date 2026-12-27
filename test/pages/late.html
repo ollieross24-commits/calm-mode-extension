@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Late pop-ups</title></head>
+<body>
+  <h1>Made-up news</h1>
+  <div id="ready" style="position:fixed;bottom:0;display:none">Sign up for our newsletter</div>
+  <video id="scripted" src="clip.webm" muted></video>
+  <script>
+    setTimeout(() => {
+      document.getElementById('ready').style.display = 'block';
+      document.body.insertAdjacentHTML('beforeend', '<div id="late" role="dialog">Before you go: here is a coupon.</div>');
+      document.getElementById('scripted').play();
+    }, 1200);
+  </script>
+</body>
+</html>

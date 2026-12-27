@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Things that must stay</title>
+<style>
+  body.locked { overflow: hidden; }
+  .box { position: fixed; border: 2px solid; background: #fff; padding: 8px; width: 45%; }
+</style>
+</head>
+<body class="locked">
+  <!-- Every element marked data-keep also carries marketing or hurry-up words, so only the safety check protects it. -->
+  <div class="box" data-keep style="top:0;left:0">We use cookies. Subscribe to our newsletter choices. <button id="accept">Accept all</button></div>
+  <div class="box" data-keep style="top:0;right:0" role="alert">Your discount code was not applied.</div>
+  <div class="box" data-keep style="top:90px;left:0">Security notice: unusual sign-in. Subscribe to updates.</div>
+  <div class="box" data-keep style="top:90px;right:0">Fraud warning: fake 50% off coupon emails are going round.</div>
+  <div class="box" data-keep style="top:180px;left:0">Error: your free shipping coupon failed to load.</div>
+  <div class="box" data-keep style="top:180px;right:0">Join our club <input type="password" aria-label="Password"></div>
+  <div class="box" data-keep style="top:270px;left:0">Get 10% off <input autocomplete="one-time-code" aria-label="Code"></div>
+  <div class="box" data-keep style="top:270px;right:0">Special offer for members <input autocomplete="cc-number" aria-label="Card"></div>
+  <div class="box" data-keep style="top:360px;left:0">Are you over 19? Sign up for exclusive offers.</div>
+  <div class="box" data-keep style="top:360px;right:0">We updated our terms. Get our app.</div>
+  <div class="box" data-keep style="top:450px;left:0">Newsletter <span role="alert">Please enter an email.</span></div>
+  <div class="box" data-keep style="top:450px;right:0">Chat with us about your garden.</div>
+  <p data-keep>Your session will time out in 2:00. Save your work.</p>
+  <p data-keep>Exam time left: 14 minutes. Hurry, offer your best answer.</p>
+  <p data-keep>Auction ends in 00:05:00. Best price wins.</p>
+  <div><h2>Your tickets are held for you</h2><p data-keep>Sale price held for 09:59</p></div>
+  <div><h2>Your tickets</h2><p data-keep>Only 2 left in stock</p></div>
+  <p data-keep>Backup finishes in 5 minutes.</p>
+  <p data-keep>Deals are reviewed daily.</p>
+  <form><p data-keep>Hurry, only 2 left in stock</p><input aria-label="Name"></form>
+  <div role="alert"><p data-keep>Only 1 left in stock</p></div>
+  <dialog id="modal" data-keep>Subscribe to our newsletter <button>Close</button></dialog>
+  <script>document.getElementById('modal').showModal();</script>
+</body>
+</html>

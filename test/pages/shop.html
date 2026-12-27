@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Made-up shop</title>
+<style>
+  body { font: 18px/1.5 system-ui, sans-serif; margin: 0; padding: 24px; }
+  body.locked { overflow: hidden; }
+  .dim { position: fixed; inset: 0; background: rgb(0 0 0 / .5); z-index: 1; }
+  .box { position: fixed; z-index: 2; left: 50%; top: 40%; transform: translate(-50%, -50%); background: #fff; border: 2px solid #333; padding: 24px; }
+  .bar { position: sticky; bottom: 0; background: #eee; padding: 8px; }
+</style>
+</head>
+<body class="locked">
+  <h1>Fern &amp; Kettle (not a real shop)</h1>
+  <div class="dim" id="dim"></div>
+  <div class="box" id="promo">
+    <h2>Join our newsletter</h2>
+    <p>Subscribe and get 10% off your first teapot.</p>
+    <label>Email <input type="email"></label> <button>Subscribe</button>
+  </div>
+  <section class="product">
+    <h2>Green teapot</h2>
+    <p id="stock">Only 2 left in stock</p>
+    <p id="viewers">14 people are viewing this right now</p>
+    <p id="countdown">Sale ends in <span id="clock">00:09:59</span></p>
+    <p id="price">Price: $24</p>
+  </section>
+  <video id="auto" src="clip.webm" muted autoplay aria-label="Teapot advert"></video>
+  <video id="manual" src="clip.webm" muted controls></video>
+  <script>
+    let left = 599;
+    setInterval(() => {
+      left -= 1;
+      document.getElementById('clock').textContent = `00:0${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
+    }, 500);
+  </script>
+</body>
+</html>
